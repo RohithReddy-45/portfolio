@@ -3,7 +3,7 @@
     "name": "Rohith Reddy",
     "description": "I build web applications, backend APIs, and mobile apps. Currently working at CtrlCampus on software for educational institutions.",
     "role": "Full-stack developer",
-    "resumeUrl": "https://drive.google.com/file/d/1sCuyhdWRP_pbeMwbQvxhZhHUa0AvD5aq/view?usp=drivesdk"
+    "resumeUrl": "https://drive.google.com/file/d/1ITxEvvbdxXabrZNjaLkJ50U8JgDpmfdg/view?usp=drive_link"
   },
   "contact": {
     "github": "https://github.com/RohithReddy-45",
@@ -23,61 +23,32 @@
       "title": "CtrlCampus",
       "category": "Education ERP",
       "role": "Professional work · Full-stack development",
-      "description": "An education ERP for admissions, academics, attendance, finance, HR, and communication. Contributed to React web interfaces, Node.js and Express APIs backed by MongoDB, and React Native mobile apps styled with Tailwind CSS.",
+      "description": "An education ERP that brings admissions, academics, attendance, finance, HR, and communication into one platform.",
       "liveUrl": "https://www.ctrlcampus.com/",
-      "tags": [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "React Native",
-        "Tailwind CSS"
-      ]
+      "tags": ["React", "Node.js", "MongoDB", "React Native"]
     },
     {
       "title": "Applyn",
       "category": "Job search & career tools",
       "role": "Personal project",
-      "description": "A job search platform to browse and save opportunities, track applications, and build resumes. Built the React and TypeScript interface and Hono APIs on Cloudflare Workers, with Drizzle ORM and Turso for data storage, Better Auth for authentication, and Zod for request validation.",
+      "description": "A job search platform to find opportunities, track applications, and build resumes. Built the web interface and backend, including AI rewriting for resume summaries and achievements with suggestions users can review before applying.",
       "liveUrl": "https://applyn.rohcode.workers.dev",
-      "tags": [
-        "React",
-        "TypeScript",
-        "TanStack",
-        "Tailwind CSS",
-        "Hono",
-        "Cloudflare Workers",
-        "Drizzle ORM",
-        "Turso",
-        "Better Auth",
-        "Zod"
-      ]
+      "tags": ["React", "TypeScript", "Hono", "Cloudflare Workers"]
     },
     {
       "title": "Transport Management System",
       "category": "Logistics prototype",
       "role": "UI development",
-      "description": "Built UI workflows for a shipper and carrier logistics prototype covering carrier invitations, auction-style bidding, multi-stop pickup and drop planning, shipment tracking, and invoice activation.",
-      "tags": ["React", "TypeScript", "Tailwind CSS", "React Query", "Zustand"]
+      "description": "Built shipper and carrier UI workflows for a logistics prototype, including bidding, multi-stop shipment planning, tracking, and invoicing.",
+      "tags": ["React", "TypeScript", "React Query", "Zustand"]
     },
     {
       "title": "Byte Tutorials",
       "category": "Learning platform",
       "role": "Personal project",
-      "description": "A tech learning platform curating YouTube tutorials across 60+ technologies, with personalized watchlists.",
+      "description": "A learning platform that organizes YouTube tutorials across 60+ technologies and lets learners save tutorials to personal watchlists.",
       "liveUrl": "https://byte-tutorials.vercel.app/",
-      "tags": [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Drizzle ORM",
-        "Turso",
-        "Zod",
-        "Sentry",
-        "Umami",
-        "Playwright"
-      ]
+      "tags": ["Next.js", "TypeScript", "Drizzle ORM", "Turso"]
     },
     {
       "title": "VS Code Portfolio",
@@ -115,7 +86,7 @@
   "experience": [
     {
       "role": "Software Engineer",
-      "description": "Developing web interfaces, backend APIs, and mobile apps for an education ERP. Working across React, Node.js, Express, MongoDB, and React Native to support everyday school operations.",
+      "description": "Developing React web interfaces, Node.js APIs, and React Native apps for educational institutions. Working across frontend, backend, and mobile features.",
       "company": "CtrlCampus",
       "timePeriod": "Feb 2025 - Present",
       "technologies": [

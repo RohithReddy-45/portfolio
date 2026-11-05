@@ -15,8 +15,8 @@ const Main = () => (
       <p className="role">{mainData.role}</p>
       <p className="intro">{mainData.description}</p>
       <div className="contact-links" aria-label="Contact links">
-        {contact.map((item) => <a key={item.name} href={item.link} target="_blank" rel="noopener noreferrer" aria-label={item.name}><item.icon size={18} aria-hidden="true" /></a>)}
         <a className="email" href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a>
+        {contact.map((item) => <a key={item.name} href={item.link} target="_blank" rel="noopener noreferrer" aria-label={item.name}><item.icon size={18} aria-hidden="true" /></a>)}
       </div>
     </header>
 
