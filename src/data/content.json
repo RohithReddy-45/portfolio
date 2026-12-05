@@ -32,7 +32,7 @@
       "category": "Job search & career tools",
       "role": "Personal project",
       "description": "A job search platform to find opportunities, track applications, and build resumes. Built the web interface and backend, including AI rewriting for resume summaries and achievements with suggestions users can review before applying.",
-      "liveUrl": "https://applyn.rohcode.workers.dev",
+      "liveUrl": "https://applyn.tech",
       "tags": ["React", "TypeScript", "Hono", "Cloudflare Workers"]
     },
     {
