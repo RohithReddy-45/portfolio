@@ -34,7 +34,9 @@ import { config } from "@/data/config";
     <meta name="twitter:app:name:iphone" content="Rohith reddy - Software Engineer" />
     <meta name="twitter:app:name:ipad" content="Rohith reddy - Software Engineer" />
     <meta name="twitter:app:name:googleplay" content="Rohith reddy - Software Engineer" />
-    <link rel="preload" href="/fonts/roboto.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <script
       is:inline
       defer
@@ -45,6 +47,7 @@ import { config } from "@/data/config";
   <body>
     <slot />
     <script>
+      import "../scripts/interactions";
       const button = document.getElementById('theme-toggle');
       const root = document.documentElement;
       function updateButton() {
@@ -53,7 +56,6 @@ import { config } from "@/data/config";
         button?.setAttribute('aria-label', label);
         button?.setAttribute('title', label);
         button?.setAttribute('aria-pressed', String(dark));
-        document.getElementById('commit-history-dark')?.setAttribute('media', dark ? 'all' : 'not all');
       }
       updateButton();
       button?.addEventListener('click', () => {
@@ -64,23 +66,3 @@ import { config } from "@/data/config";
     </script>
   </body>
 </html>
-
-<style is:global>
-  @font-face {
-    font-family: "Roboto";
-    src: url('/fonts/roboto.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
-  }
-
-  ::selection {
-    background-color: #e5e5e5;
-    color: #252525;
-  }
-
-  ::-moz-selection {
-    background-color: #e5e5e5;
-    color: #252525;
-  }
-</style>

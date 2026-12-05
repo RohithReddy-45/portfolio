@@ -1,70 +1,25 @@
-import { ArrowUpRight, Moon, Sun } from 'lucide-react';
+import { ArrowUpRight, ChevronRight, Copy, Moon, Sun, Asterisk } from 'lucide-react';
 import { contact, experience, mainData, projects, skills, commitHistory } from '@/data/data';
 import { config } from '@/data/config';
 
 const Main = () => (
-  <main id="main" className="resume">
-    <header className="resume-header">
-      <div className="heading-row">
-        <h1>{mainData.name}</h1>
-        <div className="header-actions">
-          <a className="resume-link" href={mainData.resumeUrl} target="_blank" rel="noopener noreferrer">Resume <ArrowUpRight size={13} aria-hidden="true" /></a>
-          <button id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode"><Moon className="moon-icon" size={17} aria-hidden="true" /><Sun className="sun-icon" size={17} aria-hidden="true" /></button>
-        </div>
-      </div>
-      <p className="role">{mainData.role}</p>
-      <p className="intro">{mainData.description}</p>
-      <div className="contact-links" aria-label="Contact links">
-        <a className="email" href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a>
-        {contact.map((item) => <a key={item.name} href={item.link} target="_blank" rel="noopener noreferrer" aria-label={item.name}><item.icon size={18} aria-hidden="true" /></a>)}
-      </div>
+  <main id="main" className="notebook">
+    <a className="skip-link" href="#work">Skip to work</a>
+    <header className="intro">
+      <div className="intro-heading"><h1 className="kinetic-name" aria-label={mainData.name}>{Array.from(mainData.name).map((letter,index)=><span key={index} aria-hidden="true" className={letter === ' ' ? 'name-space' : 'name-letter'} style={{animationDelay:`${index*35}ms`}}>{letter === ' ' ? '\u00a0' : letter}</span>)}<span className="name-period" aria-hidden="true">.</span></h1><button id="replay-intro" className="replay-intro" type="button" aria-label="Play name animation" title="A little wiggle"><Asterisk size={26} strokeWidth={1.3} /></button></div>
+      <p className="role">{mainData.role}<span className="role-aside"> / with a soft spot for the details</span></p>
+      <p className="bio">I build web applications, backend APIs, and mobile apps.<br className="desktop-break" /> Currently building software for educational institutions at <a href="https://www.ctrlcampus.com/" target="_blank" rel="noopener noreferrer">CtrlCampus<ArrowUpRight size={12} /></a>.</p>
+      <div className="intro-links"><a href={mainData.resumeUrl} target="_blank" rel="noopener noreferrer">Resume <ArrowUpRight size={13} /></a><a href={`mailto:${config.contactEmail}`}>Email <ArrowUpRight size={13} /></a>{contact.map(item=><a key={item.name} href={item.link} target="_blank" rel="noopener noreferrer">{item.name} <ArrowUpRight size={13} /></a>)}</div>
     </header>
-
-    <section aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      {experience.map((exp) => (
-        <article key={`${exp.company}-${exp.role}`}>
-          <div className="heading-row"><h3>{exp.role} · {exp.company}</h3><span className="date">{exp.timePeriod}</span></div>
-          <p>{exp.description}</p>
-        </article>
-      ))}
+    <nav className="page-index" aria-label="Page sections"><span className="index-label">A little index <span aria-hidden="true">↴</span></span><a href="#work">Work</a><a href="#experience">Experience</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></nav>
+    <section id="work" aria-labelledby="work-title"><div className="section-heading"><h2 id="work-title">Selected work <span id="project-count">{projects.length}</span></h2><span className="unfold-hint">A few things, made real</span></div>
+      <div className="work-filters" role="group" aria-label="Filter projects by platform">{['All','Web','Backend','Mobile'].map((filter,index)=><button key={filter} type="button" data-filter={filter.toLowerCase()} aria-pressed={index===0}><span>{filter}</span></button>)}<span className="filter-note" aria-hidden="true">pick a layer ↙</span></div><span id="filter-status" className="sr-only" role="status" /><div className="project-list">{projects.map((project,index)=><details className="project" key={project.title} data-platforms={[...(project.title === 'VS Code Portfolio' ? [] : ['web']), ...(project.tags.some(tag=>['Node.js','Hono','Next.js','Express.js'].includes(tag)) ? ['backend'] : []), ...(project.tags.includes('React Native') ? ['mobile'] : [])].join(' ')}><summary><span className="project-number">{String(index+1).padStart(2,'0')}</span><span className="project-label"><span className="project-name"><span className="title-roll"><span>{project.title}</span><span aria-hidden="true">{project.title}</span></span></span><span className="project-category">{project.category}</span></span><span className="project-action" aria-hidden="true"><span className="open-label">Explore</span><span className="close-label">Close</span><span className="plus-sign">+</span></span></summary><div className="project-body"><p className="contribution">{project.role}</p><p>{project.description}</p><ul className="tags" aria-label={`${project.title} technologies`}>{project.tags.map(tag=><li key={tag}>{tag}</li>)}</ul><div className="project-links">{'liveUrl' in project && project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">{project.liveUrl.includes('youtube.com')?'Watch demo':'Visit project'} <ArrowUpRight size={13} /></a>}{'githubUrl' in project && project.githubUrl && <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">Source code <ArrowUpRight size={13} /></a>}</div></div></details>)}</div>
+      <a className="more-link" href={`${config.social.github}?tab=repositories`} target="_blank" rel="noopener noreferrer">More on GitHub <ArrowUpRight size={13} /></a>
     </section>
-
-    <section aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      {projects.slice(0, 4).map((project) => (
-        <article className="project" key={project.title}>
-          <div className="heading-row">
-            <h3>{project.title}</h3>
-            <div className="project-links">
-              {'liveUrl' in project && project.liveUrl && <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" aria-label={`${project.title}: ${project.liveUrl.includes('youtube.com') ? 'watch demo' : 'visit website'}`}>{project.liveUrl.includes('youtube.com') ? 'Demo' : 'Website'} <ArrowUpRight size={12} aria-hidden="true" /></a>}
-              {'githubUrl' in project && project.githubUrl && <a href={project.githubUrl} target="_blank" rel="noopener noreferrer" aria-label={`${project.title}: view code`}>Code <ArrowUpRight size={12} aria-hidden="true" /></a>}
-            </div>
-          </div>
-          <p className="project-role">{project.role}{project.category === 'Logistics prototype' ? ' · Prototype' : ''}</p>
-          <p>{project.description}</p>
-          <ul className="tags" aria-label={`${project.title} technologies`}>{project.tags.map((tag) => <li key={tag}>{tag}</li>)}</ul>
-        </article>
-      ))}
-      <a className="more-projects" href={`${config.social.github}?tab=repositories`} target="_blank" rel="noopener noreferrer">Show more on GitHub <ArrowUpRight size={12} aria-hidden="true" /></a>
-    </section>
-
-    <section className="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills</h2>
-      <dl>{Object.entries(skills).map(([category, tools]) => <div key={category}><dt>{category.replace(' Technologies', '')}</dt><dd>{tools.join(', ')}</dd></div>)}</dl>
-    </section>
-    <section className="activity" aria-labelledby="activity-title">
-      <div className="heading-row"><h2 id="activity-title">Personal GitHub</h2><a href={commitHistory.url} target="_blank" rel="noopener noreferrer">Commit history <ArrowUpRight size={12} aria-hidden="true" /></a></div>
-      <p>{commitHistory.caption}</p>
-      <a className="commit-graph" href={commitHistory.url} target="_blank" rel="noopener noreferrer">
-        <picture>
-          <source id="commit-history-dark" media="(prefers-color-scheme: dark)" srcSet={commitHistory.darkImageUrl} />
-          <img alt={`${mainData.name}'s personal GitHub commit history`} src={commitHistory.lightImageUrl} width={800} height={400} loading="lazy" decoding="async" />
-        </picture>
-      </a>
-    </section>
-    <footer><a href={`mailto:${config.contactEmail}`}>Get in touch <ArrowUpRight size={12} aria-hidden="true" /></a><span>{mainData.name}</span></footer>
+    <section id="experience" aria-labelledby="experience-title"><div className="section-heading"><h2 id="experience-title">Experience</h2><span>Where I'm building</span></div>{experience.map(exp=><article className="experience" key={exp.company}><div className="experience-heading"><h3>{exp.company}</h3><span>{exp.timePeriod}</span></div><p className="experience-role">{exp.role}</p><p>{exp.description}</p></article>)}</section>
+    <section id="toolkit" aria-labelledby="toolkit-title"><div className="section-heading"><h2 id="toolkit-title">Toolkit</h2><span>The familiar tools</span></div><dl className="toolkit">{Object.entries(skills).filter(([category])=>category!=='Others').map(([category,tools])=><div key={category}><dt>{category.replace(' Technologies','')}</dt><dd>{tools.slice(0,4).join(', ')}</dd></div>)}</dl><details className="all-tools"><summary>Full toolkit <ChevronRight className="disclosure-icon" size={13} /></summary><dl className="toolkit">{Object.entries(skills).map(([category,tools])=><div key={category}><dt>{category.replace(' Technologies','')}</dt><dd>{tools.join(', ')}</dd></div>)}</dl></details></section>
+    <section id="contact" className="contact" aria-labelledby="contact-title"><div className="section-heading"><h2 id="contact-title">A conversation starts here</h2></div><p>Have something in mind? I'd like to hear about it.</p><div className="email-row"><a href={`mailto:${config.contactEmail}`}>{config.contactEmail}</a><button id="copy-email" type="button" data-email={config.contactEmail} aria-label="Copy email address" title="Copy email address"><Copy size={14} /></button><span id="copy-status" role="status" /></div></section>
+    <footer><div className="footer-top"><a className="signature" href="#main" aria-label="Back to top">Made of curiosity<span>↟</span></a><div className="preferences"><button id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><Moon className="moon-icon" size={15} /><Sun className="sun-icon" size={15} /></button></div></div><div className="footer-bottom"><span>A small corner of the internet.</span><a href={commitHistory.url} target="_blank" rel="noopener noreferrer">Personal commit history <ArrowUpRight size={11} /></a></div></footer>
   </main>
 );
-
 export default Main;
