@@ -109,10 +109,14 @@
       "Redux.js",
       "TanStack",
       "Zustand",
+      "React Router",
+      "React Hook Form",
+      "Yup",
+      "Vite",
       "CSS",
       "Tailwind CSS",
       "Bootstrap",
-      "Framer motion"
+      "Framer Motion"
     ],
     "Backend Technologies": [
       "Node.js",
@@ -120,12 +124,15 @@
       "Hono",
       "Postgres",
       "MongoDB",
+      "Mongoose",
       "Drizzle ORM",
-      "Prisma ORM"
+      "Prisma ORM",
+      "Joi",
+      "OpenAPI (Swagger)"
     ],
-    "Mobile Technologies": ["React Native", "Expo", "Nativewind", "Reanimated"],
+    "Mobile Technologies": ["React Native", "Expo", "NativeWind", "Reanimated"],
     "Others": [
-      "Shadcn",
+      "shadcn/ui",
       "Better Auth",
       "Docker",
       "CI/CD",
