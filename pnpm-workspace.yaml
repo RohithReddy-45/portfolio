@@ -1,0 +1,8 @@
+packages:
+  - "."
+
+# pnpm 11 reads this to decide which dependencies may run install scripts.
+allowBuilds:
+  "@tailwindcss/oxide": true
+  esbuild: true
+  sharp: true

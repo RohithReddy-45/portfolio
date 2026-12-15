@@ -3,6 +3,7 @@ import { config } from "@/data/config";
 
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
 const ogImageUrl = new URL("/og-image.png", Astro.site);
+const twitterHandle = `@${new URL(config.social.twitter).pathname.slice(1)}`;
 ---
 
 <!doctype html>
@@ -34,7 +35,7 @@ const ogImageUrl = new URL("/og-image.png", Astro.site);
     <link rel="canonical" href={canonicalUrl} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogImageUrl} />
-    <meta name="twitter:site" content={config.social.twitter} />
+    <meta name="twitter:site" content={twitterHandle} />
     <meta name="twitter:title" content={config.siteTitle} />
     <meta name="twitter:description" content={config.description} />
     <meta name="twitter:app:name:iphone" content="Rohith reddy - Software Engineer" />
