@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devroh.com/sitemap.xml

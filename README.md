@@ -2,7 +2,7 @@
 
 This is my personal portfolio website built with Astro, React, and Tailwind CSS to showcase my projects and skills.
 
-**Live URL:** [https://rohith-reddy.vercel.app](https://rohith-reddy.vercel.app)
+**Live URL:** [https://devroh.com](https://devroh.com)
 
 ## 🛠️ Tools and Technologies Used
 

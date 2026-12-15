@@ -6,6 +6,7 @@ import react from "@astrojs/react";
 
 // https://astro.build/config
 export default defineConfig({
+  site: "https://devroh.com",
   output: "static",
   compressHTML: true,
   vite: {
