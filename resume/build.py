@@ -48,10 +48,9 @@ LINKS = [  # (label shown, href)
 # ---- shared content -------------------------------------------------------
 CTRL = {  # CtrlCampus bullets, keyed so each variant can order them
     'web': 'Build **React** and **TypeScript** admin web interfaces for the ERP\'s admissions, exams, HR, transport and finance modules, including reports and bulk uploads.',
-    'api': 'Develop **Node.js** and **Express** APIs on **MongoDB** for the platform\'s web and mobile workflows, including expense management and exam hall tickets.',
+    'api': 'Develop **Node.js** and **Express** APIs on **MongoDB** for the platform\'s web and mobile workflows, including expense management, exam hall tickets and AI rephrase.',
     'rn': 'Developed **React Native** mobile apps and shipped them to the stores.',
     'crm': 'Build admissions CRM features for leads, enquiries and campaigns.',
-    'ai': 'Added an AI rephrase feature for announcements, lessons and expenses.',
 }
 
 PROJECTS = {
@@ -102,7 +101,7 @@ VARIANTS = {
         file='Rohith-Reddy-Resume-FullStack',
         headline='Full-Stack Software Engineer',
         summary='Full-stack software engineer with {TENURE} at CtrlCampus, building React web interfaces, Node.js APIs and React Native apps for an education ERP. Built Applyn, a job search and resume platform, end to end with TypeScript, Hono and Cloudflare Workers.',
-        ctrl=['web', 'api', 'rn', 'crm', 'ai'],
+        ctrl=['web', 'api', 'rn', 'crm'],
         projects=['applyn', 'byte', 'tms', 'vscode'],
         skills=['Programming Languages', 'Frontend', 'Backend and APIs', 'Databases', 'Mobile', 'Testing and tooling'],
     ),
@@ -110,7 +109,7 @@ VARIANTS = {
         file='Rohith-Reddy-Resume-Frontend',
         headline='Software Engineer | React and TypeScript',
         summary='Software engineer with {TENURE} at CtrlCampus, building React interfaces for an education ERP alongside Node.js APIs and React Native screens. Built Applyn, a job search and resume editor with templates and PDF export, in React and TypeScript.',
-        ctrl=['web', 'crm', 'rn', 'api', 'ai'],
+        ctrl=['web', 'crm', 'rn', 'api'],
         projects=['applyn', 'tms', 'byte', 'vscode'],
         skills=['Programming Languages', 'Frontend', 'Testing and tooling', 'Backend and APIs', 'Databases', 'Mobile'],
     ),
@@ -118,7 +117,7 @@ VARIANTS = {
         file='Rohith-Reddy-Resume-Mobile',
         headline='Software Engineer | React Native and Node.js',
         summary='Software engineer with {TENURE} at CtrlCampus, building React Native screens, React web interfaces and Node.js APIs for an education ERP. Built a VS Code-themed mobile portfolio with Expo, NativeWind and Reanimated, and Applyn, a full-stack job search platform.',
-        ctrl=['rn', 'web', 'api', 'crm', 'ai'],
+        ctrl=['rn', 'web', 'api', 'crm'],
         projects=['vscode', 'applyn', 'byte', 'tms'],
         skills=['Programming Languages', 'Mobile', 'Frontend', 'Backend and APIs', 'Databases', 'Testing and tooling'],
     ),
