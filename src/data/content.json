@@ -86,7 +86,7 @@
   "experience": [
     {
       "role": "Software Engineer",
-      "description": "Building admin web interfaces in React and TypeScript and Node.js APIs for admissions, exams, HR, transport, finance and expenses. Also built the React Native admin app and the web apps that run inside it, with releases on the Play Store.",
+      "description": "Building admin web interfaces in React and TypeScript and Node.js APIs for admissions, exams, HR, transport, finance and expenses. Also built the React Native admin app, released on the Play Store.",
       "company": "CtrlCampus",
       "timePeriod": "Feb 2025 - Present",
       "technologies": [
