@@ -25,7 +25,7 @@
       "role": "Professional work · Full-stack development",
       "description": "An education ERP that brings admissions, academics, attendance, finance, HR, and communication into one platform.",
       "liveUrl": "https://www.ctrlcampus.com/",
-      "tags": ["React", "Node.js", "MongoDB", "React Native"]
+      "tags": ["React", "TypeScript", "Node.js", "Express", "MongoDB", "React Native"]
     },
     {
       "title": "Applyn",

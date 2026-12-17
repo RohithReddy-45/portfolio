@@ -20,6 +20,7 @@ const personSchema = JSON.stringify({
 <html lang="en">
   <head>
     <script is:inline>
+      document.documentElement.classList.add('js');
       let theme;
       try { theme = localStorage.getItem('theme'); } catch {}
       document.documentElement.dataset.theme = theme === 'light' || theme === 'dark'
