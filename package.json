@@ -6,7 +6,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "resume": "python3 -I resume/build.py"
   },
   "dependencies": {
     "@astrojs/react": "^4.3.0",
