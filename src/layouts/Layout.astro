@@ -4,6 +4,16 @@ import { config } from "@/data/config";
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
 const ogImageUrl = new URL("/og-image.png", Astro.site);
 const twitterHandle = `@${new URL(config.social.twitter).pathname.slice(1)}`;
+const personSchema = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: config.author,
+  url: canonicalUrl.href,
+  jobTitle: "Software Engineer",
+  description: config.description,
+  worksFor: { "@type": "Organization", name: "CtrlCampus", url: "https://www.ctrlcampus.com/" },
+  sameAs: [config.social.github, config.social.linkedin, config.social.twitter],
+});
 ---
 
 <!doctype html>
@@ -38,9 +48,7 @@ const twitterHandle = `@${new URL(config.social.twitter).pathname.slice(1)}`;
     <meta name="twitter:site" content={twitterHandle} />
     <meta name="twitter:title" content={config.siteTitle} />
     <meta name="twitter:description" content={config.description} />
-    <meta name="twitter:app:name:iphone" content="Rohith reddy - Software Engineer" />
-    <meta name="twitter:app:name:ipad" content="Rohith reddy - Software Engineer" />
-    <meta name="twitter:app:name:googleplay" content="Rohith reddy - Software Engineer" />
+    <script type="application/ld+json" set:html={personSchema} />
     <link rel="preload" href="/fonts/roboto.woff2" as="font" type="font/woff2" crossorigin />
     <script
       is:inline

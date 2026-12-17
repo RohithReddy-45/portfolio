@@ -3,7 +3,7 @@
     "name": "Rohith Reddy",
     "description": "I build web applications, backend APIs, and mobile apps. Currently working at CtrlCampus on software for educational institutions.",
     "role": "Full-stack developer",
-    "resumeUrl": "https://drive.google.com/file/d/1ITxEvvbdxXabrZNjaLkJ50U8JgDpmfdg/view?usp=drive_link"
+    "resumeUrl": "/resume.pdf"
   },
   "contact": {
     "github": "https://github.com/RohithReddy-45",
@@ -148,7 +148,7 @@
     ]
   },
   "metadata": {
-    "description": "Rohith Reddy is a full-stack developer building web applications, backend APIs, and mobile apps. Experience and projects including CtrlCampus, Applyn, and a logistics prototype.",
+    "description": "Rohith Reddy is a full-stack developer building web apps, backend APIs and mobile apps. Works at CtrlCampus; projects include Applyn and Byte Tutorials.",
     "keywords": "portfolio, frontend, Software Engineer, Web Developer, full-stack development, frontend engineering, JavaScript, TypeScript, React, Node.js, web applications, responsive design, UI/UX, backend development"
   }
 }
