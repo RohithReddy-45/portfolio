@@ -38,7 +38,7 @@ article > .project-role { font-size: 12px; margin-top: 2px; }
 .skills dl > div { display: grid; grid-template-columns: 94px 1fr; gap: 12px; margin-top: 8px; font-size: 13px; }
 .skills dt { font-weight: 500; }
 .skills dd { margin: 0; color: var(--muted); }
-.activity .heading-row > a { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); font-size: 12px; }
+.activity .heading-row > a { display: inline-flex; align-items: center; gap: 4px; min-height: 24px; color: var(--muted); font-size: 12px; }
 .activity p { margin-bottom: 16px; color: var(--muted); font-size: 13px; }
 .commit-graph, .commit-graph img { display: block; width: 100%; }
 .commit-graph img { height: auto; }
